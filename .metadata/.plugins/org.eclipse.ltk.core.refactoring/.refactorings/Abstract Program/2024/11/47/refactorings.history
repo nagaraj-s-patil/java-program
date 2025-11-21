@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.Jone&apos; to &apos;John&apos;&#x0D;&#x0A;- Original project: &apos;Abstract Program&apos;&#x0D;&#x0A;- Original element: &apos;com.Jone&apos;&#x0D;&#x0A;- Renamed element: &apos;com.John&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Jone&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;com{Jone.java[Jone" matchStrategy="1" name="John" qualified="false" references="true" similarDeclarations="false" stamp="1732249529240" textual="false" version="1.0"/>
+</session>

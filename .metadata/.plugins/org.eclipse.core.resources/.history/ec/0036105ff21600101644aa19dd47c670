@@ -1,0 +1,20 @@
+package com;
+
+import java.util.ArrayList;
+import java.util.Iterator;
+
+public class Ex1 {
+	public static void main(String[] args) {
+		
+		
+		ArrayList random=new ArrayList();
+		
+		random.add("varun");
+		random.add(21);
+		random.add(960654157);
+		
+		random.add("agfghj afadsfh hfkfsgfhkf");
+		
+		System.out.println(random);
+	}
+}
